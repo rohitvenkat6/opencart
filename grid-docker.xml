@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" thread-count="5">
+<groups>
+<run>
+<include name="Master"/>
+<!--  <include name="Sanity"/> -->
+<!--<include name="Regression"/> -->
+<!-- <exclude name=" "/> -->
+</run>
+</groups>
+<listeners>
+<listener class-name="utilities.ExtentReportManager"/>
+</listeners>
+  <test  name="Linux-Chrome">
+  <parameter name="os" value="Linux"></parameter>
+    <parameter name="browser" value="chrome"></parameter>
+    <classes>
+       <class name="testCases.TC001_AccountRegistrationTest"/> 
+         <class name="testCases.TC002_LoginTest"/> 
+      
+      <!-- <class name="testCases.TC003_LoginDDT"/> -->
+      
+    </classes>
+  </test> <!-- Test -->
+  <test  name="Linux-Firefox">
+  <parameter name="os" value="Linux"></parameter>
+    <parameter name="browser" value="firefox"></parameter>
+    <classes>
+       <class name="testCases.TC001_AccountRegistrationTest"/> 
+         <class name="testCases.TC002_LoginTest"/> 
+      
+      <!-- <class name="testCases.TC003_LoginDDT"/> -->
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+
+
